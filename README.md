@@ -10,3 +10,6 @@ Run: `node src/tester.js`
 
 ---
 *Released under the MIT License by nxtdy2020rr.*
+
+---
+*Released under the MIT License by alibasit-lgtm4.*
