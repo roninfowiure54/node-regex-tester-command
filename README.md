@@ -16,3 +16,6 @@ Run: `node src/tester.js`
 
 ---
 *Released under the MIT License by AlexanderAM1231.*
+
+---
+*Released under the MIT License by jocck96.*
