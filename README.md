@@ -1,0 +1,9 @@
+# node-regex-tester-command - Shared Open Source Project - Open-Source Project
+Interactive pattern match CLI tool.
+Run: `node src/tester.js`
+
+---
+*Maintained and deployed by the node-regex-tester-command team.*
+
+---
+*Released under the MIT License by Sassywow.*
