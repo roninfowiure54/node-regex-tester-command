@@ -7,3 +7,6 @@ Run: `node src/tester.js`
 
 ---
 *Released under the MIT License by Sassywow.*
+
+---
+*Released under the MIT License by nxtdy2020rr.*
